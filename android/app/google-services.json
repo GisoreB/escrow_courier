@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "88848021559",
+    "project_id": "escrow-courier-9883e",
+    "storage_bucket": "escrow-courier-9883e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:88848021559:android:7cef5e223aee2a7ff427b2",
+        "android_client_info": {
+          "package_name": "com.kazungudev.escrowcourierflutterapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD7In8RXgAaT3Kc311ZaZSaOW5It1VJY2o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
